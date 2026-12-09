@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "resume": "My name is Arun Kumar. I have 2 years of experience as a Python Developer. My skills include Python, SQL, Django and REST API development.",
+    "expected": {
+      "name": "Arun Kumar",
+      "skills": ["Python", "SQL", "Django", "REST API"],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": 2,
+    "resume": "Priya Sharma is a fresher who recently completed her Computer Science degree. She knows Java, HTML, CSS and JavaScript. She has no professional work experience.",
+    "expected": {
+      "name": "Priya Sharma",
+      "skills": ["Java", "HTML", "CSS", "JavaScript"],
+      "years_experience": 0
+    }
+  },
+  {
+    "id": 3,
+    "resume": "Karthik Raj has worked for 5 years as a Data Analyst. He is skilled in Excel, Python, SQL, Power BI and data visualization.",
+    "expected": {
+      "name": "Karthik Raj",
+      "skills": ["Excel", "Python", "SQL", "Power BI", "Data Visualization"],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": 4,
+    "resume": "Meena Joseph has 3 years of experience in web development. Her technical skills include React, JavaScript, HTML, CSS and Node.js.",
+    "expected": {
+      "name": "Meena Joseph",
+      "skills": ["React", "JavaScript", "HTML", "CSS", "Node.js"],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": 5,
+    "resume": "Vijay Anand is a Machine Learning Engineer with 4 years of experience. His skills include Python, Machine Learning, TensorFlow, NumPy and Pandas.",
+    "expected": {
+      "name": "Vijay Anand",
+      "skills": ["Python", "Machine Learning", "TensorFlow", "NumPy", "Pandas"],
+      "years_experience": 4
+    }
+  }
+]

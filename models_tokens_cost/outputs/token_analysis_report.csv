@@ -1,0 +1,6 @@
+Text Type	Words	Tokens	Words per Token
+Sentence	8	10	0.800
+Paragraph	34	39	0.872
+Page	2,320	2,981	0.778
+JSON	16	43	0.372
+Tamil Sentence	5	71	0.070

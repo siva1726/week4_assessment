@@ -1,0 +1,92 @@
+[
+    {
+        "mode": "without_step_by_step",
+        "problem_id": 1,
+        "question": "Ravi has 12 pencils. His friend gives him 8 more pencils. How many pencils does Ravi have now?",
+        "expected_answer": 20,
+        "predicted_answer": 20.0,
+        "correct": true,
+        "model_output": "To find the total number of pencils Ravi has now, we need to add the initial number of pencils (12) to the number of pencils his friend gave him (8).\n\n12 + 8 = 20\n\nFINAL ANSWER: 20"
+    },
+    {
+        "mode": "without_step_by_step",
+        "problem_id": 2,
+        "question": "A shop has 30 apples. It sells 12 apples. How many apples are left?",
+        "expected_answer": 18,
+        "predicted_answer": 18.0,
+        "correct": true,
+        "model_output": "To find the number of apples left, we need to subtract the number of apples sold from the total number of apples.\n\n30 (total apples) - 12 (apples sold) = 18\n\nFINAL ANSWER: 18"
+    },
+    {
+        "mode": "without_step_by_step",
+        "problem_id": 3,
+        "question": "There are 4 boxes. Each box contains 6 books. How many books are there in total?",
+        "expected_answer": 24,
+        "predicted_answer": 24.0,
+        "correct": true,
+        "model_output": "To find the total number of books, multiply the number of boxes by the number of books in each box.\n\nNumber of boxes: 4\nNumber of books in each box: 6\n\nTotal number of books: 4 x 6 = 24\n\nFINAL ANSWER: 24"
+    },
+    {
+        "mode": "without_step_by_step",
+        "problem_id": 4,
+        "question": "A car travels 60 kilometres in 2 hours. What is its average speed in kilometres per hour?",
+        "expected_answer": 30,
+        "predicted_answer": 30.0,
+        "correct": true,
+        "model_output": "To find the average speed, we need to divide the distance traveled by the time taken.\n\nDistance = 60 km\nTime = 2 hours\n\nAverage speed = Distance / Time\n= 60 km / 2 hours\n= 30 km/h\n\nFINAL ANSWER: 30"
+    },
+    {
+        "mode": "without_step_by_step",
+        "problem_id": 5,
+        "question": "A shirt costs 50 dollars. The shop gives a 20 percent discount. What is the final price in dollars?",
+        "expected_answer": 40,
+        "predicted_answer": 40.0,
+        "correct": true,
+        "model_output": "To find the final price, first calculate the discount amount:\n\nDiscount = 20% of 50 dollars\n= 0.20 * 50\n= 10 dollars\n\nNow, subtract the discount from the original price:\n\nFinal price = Original price - Discount\n= 50 dollars - 10 dollars\n= 40 dollars\n\nFINAL ANSWER: 40"
+    },
+    {
+        "mode": "with_step_by_step",
+        "problem_id": 1,
+        "question": "Ravi has 12 pencils. His friend gives him 8 more pencils. How many pencils does Ravi have now?",
+        "expected_answer": 20,
+        "predicted_answer": 20.0,
+        "correct": true,
+        "model_output": "Here's the step-by-step calculation:\n\n1. Ravi starts with 12 pencils.\n2. His friend gives him 8 more pencils.\n3. To find the total number of pencils Ravi has now, add the initial number of pencils (12) to the number of pencils his friend gave him (8).\n4. 12 + 8 = 20\n\nFINAL ANSWER: 20"
+    },
+    {
+        "mode": "with_step_by_step",
+        "problem_id": 2,
+        "question": "A shop has 30 apples. It sells 12 apples. How many apples are left?",
+        "expected_answer": 18,
+        "predicted_answer": 18.0,
+        "correct": true,
+        "model_output": "Here's the step-by-step calculation:\n\n1. Start with the initial number of apples: 30\n2. Subtract the number of apples sold: 30 - 12 = 18\n3. The remaining number of apples is 18.\n\nFINAL ANSWER: 18"
+    },
+    {
+        "mode": "with_step_by_step",
+        "problem_id": 3,
+        "question": "There are 4 boxes. Each box contains 6 books. How many books are there in total?",
+        "expected_answer": 24,
+        "predicted_answer": 24.0,
+        "correct": true,
+        "model_output": "Here's the step-by-step calculation:\n\n1. Identify the number of boxes: 4\n2. Identify the number of books in each box: 6\n3. Multiply the number of boxes by the number of books in each box: 4 x 6 = 24\n\nExplanation: This problem involves multiplication, where we are multiplying the number of boxes by the number of books in each box to find the total number of books.\n\nFINAL ANSWER: 24"
+    },
+    {
+        "mode": "with_step_by_step",
+        "problem_id": 4,
+        "question": "A car travels 60 kilometres in 2 hours. What is its average speed in kilometres per hour?",
+        "expected_answer": 30,
+        "predicted_answer": 30.0,
+        "correct": true,
+        "model_output": "To find the average speed, we need to divide the total distance traveled by the total time taken.\n\nStep 1: Identify the total distance traveled and the total time taken.\nDistance = 60 km\nTime = 2 hours\n\nStep 2: Divide the distance by the time to find the average speed.\nAverage Speed = Distance / Time\n= 60 km / 2 hours\n= 30 km/h\n\nFINAL ANSWER: 30"
+    },
+    {
+        "mode": "with_step_by_step",
+        "problem_id": 5,
+        "question": "A shirt costs 50 dollars. The shop gives a 20 percent discount. What is the final price in dollars?",
+        "expected_answer": 40,
+        "predicted_answer": 40.0,
+        "correct": true,
+        "model_output": "Here's the step-by-step calculation:\n\n1. Calculate the discount amount: 20% of $50 = 0.20 x $50 = $10\n2. Subtract the discount from the original price: $50 - $10 = $40\n\nFINAL ANSWER: $40"
+    }
+]

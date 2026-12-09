@@ -1,0 +1,7 @@
+TOKEN COST CALCULATION
+----------------------------------------
+Chats per day: 1000
+Monthly input tokens: 45000000
+Monthly output tokens: 12000000
+Daily cost: $ 0.35
+Monthly cost: $ 10.5

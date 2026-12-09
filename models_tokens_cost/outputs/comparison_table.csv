@@ -1,0 +1,5 @@
+Family	Owner	Weights	Example context window	Strengths
+GPT	OpenAI	Closed	Up to 1.05M (GPT-6 Luna)	Reasoning, coding, tool use
+Claude	Anthropic	Closed	Up to 1M (supported models)	Writing, coding, long documents
+Llama	Meta	Open weights	Up to 10M (Llama 4 Scout)	Customization, self-hosting, multimodal
+Gemini	Google	Closed	Up to 1M (supported models)	Multimodal, reasoning, long context

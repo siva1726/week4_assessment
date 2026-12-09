@@ -1,0 +1,160 @@
+prompt_version,ticket_id,ticket,expected_category,predicted_category,expected_priority,predicted_priority,category_correct,priority_correct,correct,raw_output
+classification_v1.txt,1,I was charged twice for my monthly subscription.,Billing,Billing,High,High,True,True,True,"Category: Billing
+Priority: High"
+classification_v1.txt,2,Please explain the additional tax amount in my invoice.,Billing,Technical,Medium,Low,False,False,False,"Category: Technical
+Priority: Low"
+classification_v1.txt,3,I want a refund for the payment made yesterday.,Billing,Billing,Medium,High,True,False,False,"Category: Billing
+Priority: High"
+classification_v1.txt,4,My credit card was charged but the order was cancelled.,Billing,Technical,High,High,False,True,False,"Category: Technical
+Priority: High"
+classification_v1.txt,5,Can you send me a copy of last month's invoice?,Billing,Billing,Low,Low,True,True,True,"Category: Billing
+Priority: Low"
+classification_v1.txt,6,The application crashes every time I click the login button.,Technical,Technical,High,High,True,True,True,"Category: Technical
+Priority: High"
+classification_v1.txt,7,The dashboard takes a long time to load.,Technical,Technical,Medium,High,True,False,False,"Category: Technical
+Priority: High"
+classification_v1.txt,8,I am getting a 500 server error when uploading a file.,Technical,Technical,High,High,True,True,True,"Category: Technical
+Priority: High"
+classification_v1.txt,9,How can I change the display language in the application?,Technical,Technical,Low,Medium,True,False,False,"Category: Technical
+Priority: Medium"
+classification_v1.txt,10,The download button is not responding.,Technical,Technical,Medium,High,True,False,False,"Category: Technical
+Priority: High"
+classification_v1.txt,11,I forgot my password and cannot access my account.,Account,Technical,High,High,False,True,False,"Category: Technical
+Priority: High"
+classification_v1.txt,12,Please update the phone number linked to my profile.,Account,Account,Low,Low,True,True,True,"Category: Account
+Priority: Low"
+classification_v1.txt,13,My account has been locked after several login attempts.,Account,Technical,High,High,False,True,False,"Category: Technical
+Priority: High"
+classification_v1.txt,14,I want to change my account email address.,Account,Account,Medium,Medium,True,True,True,"Category: Account
+Priority: Medium"
+classification_v1.txt,15,Please tell me how to update my profile picture.,Account,Account,Low,Low,True,True,True,"Category: Account
+Priority: Low"
+classification_v2.txt,1,I was charged twice for my monthly subscription.,Billing,Billing,High,Medium,True,False,False,"Based on the ticket, I would classify it as follows:
+
+{
+  ""category"": ""Billing"",
+  ""priority"": ""Medium""
+}
+
+Reasoning:
+
+* The ticket is related to a billing issue, specifically a payment error (being charged twice).
+* While it's a significant issue, it's not a major service failure or application crash, which would be classified as High priority.
+* It's also not a general information request or non-urgent profile update, which would be classified as Low priority.
+* Therefore, I would classify it as Medium priority, indicating a partial functionality issue that needs attention"
+classification_v2.txt,2,Please explain the additional tax amount in my invoice.,Billing,Billing,Medium,Low,True,False,False,"Based on the ticket, I would classify it as:
+
+{
+  ""category"": ""Billing"",
+  ""priority"": ""Low""
+}
+
+Reasoning: The ticket is asking for general information about an additional tax amount in an invoice, which is a non-urgent query that does not indicate a major issue or urgent need for assistance. Therefore, it falls under the ""Low"" priority category."
+classification_v2.txt,3,I want a refund for the payment made yesterday.,Billing,Billing,Medium,Medium,True,True,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Medium""
+}"
+classification_v2.txt,4,My credit card was charged but the order was cancelled.,Billing,Billing,High,High,True,True,True,"Based on the ticket, I would classify it as follows:
+
+{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}
+
+Reasoning:
+
+* The ticket mentions a payment issue (""My credit card was charged"") and a cancellation (""the order was cancelled""), which falls under the Billing category.
+* The priority is High because the payment was charged incorrectly, which is a significant issue that requires immediate attention."
+classification_v2.txt,5,Can you send me a copy of last month's invoice?,Billing,Billing,Low,Low,True,True,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Low""
+}"
+classification_v2.txt,6,The application crashes every time I click the login button.,Technical,Technical,High,High,True,True,True,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}"
+classification_v2.txt,7,The dashboard takes a long time to load.,Technical,Technical,Medium,Medium,True,True,True,"Based on the provided ticket, I would classify it as follows:
+
+{
+  ""category"": ""Technical"",
+  ""priority"": ""Medium""
+}
+
+Reasoning:
+
+* The ticket mentions a specific issue with the dashboard taking a long time to load, which is a technical problem.
+* While it's a performance issue, it's not a major service failure or application crash, which would be classified as High priority. However, it's not a general information request or a minor issue, which would be classified as Low priority. Therefore, Medium priority is the most suitable classification."
+classification_v2.txt,8,I am getting a 500 server error when uploading a file.,Technical,Technical,High,High,True,True,True,"Based on the ticket, I would classify it as:
+
+{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}
+
+Reasoning:
+
+* The ticket mentions a ""500 server error"", which is a common error code for server-side issues.
+* The error is related to uploading a file, which suggests a technical issue with the application's functionality.
+* Since the error is a server-side issue, it falls under the Technical category.
+* Given the severity of the error (500), it is considered a High-priority issue, as it may indicate a major service failure or application crash."
+classification_v2.txt,9,How can I change the display language in the application?,Technical,Account,Low,Low,False,True,False,"{
+  ""category"": ""Account"",
+  ""priority"": ""Low""
+}"
+classification_v2.txt,10,The download button is not responding.,Technical,Technical,Medium,Medium,True,True,True,"Based on the provided ticket, I would classify it as follows:
+
+{
+  ""category"": ""Technical"",
+  ""priority"": ""Medium""
+}
+
+Reasoning:
+
+* The ticket is related to a technical issue with the application, specifically the download button not responding.
+* While it's a functionality issue, it's not a major service failure or application crash, which would be classified as High priority. However, it's not a general information request or a minor issue, which would be classified as Low priority. Therefore, Medium priority is the most suitable classification."
+classification_v2.txt,11,I forgot my password and cannot access my account.,Account,Account,High,Medium,True,False,False,"Based on the ticket, I would classify it as follows:
+
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium""
+}
+
+Reasoning:
+
+* The ticket is related to a login issue, which falls under the ""Account"" category.
+* The priority is ""Medium"" because the ticket is not a critical issue (e.g. account locked or payment charged incorrectly), but rather a request for assistance with resetting the password."
+classification_v2.txt,12,Please update the phone number linked to my profile.,Account,Account,Low,Low,True,True,True,"{
+  ""category"": ""Account"",
+  ""priority"": ""Low""
+}"
+classification_v2.txt,13,My account has been locked after several login attempts.,Account,Account,High,High,True,True,True,"Based on the ticket, I would classify it as follows:
+
+{
+  ""category"": ""Account"",
+  ""priority"": ""High""
+}
+
+Reasoning: The ticket mentions that the account has been locked after several login attempts, which is a security measure to prevent unauthorized access. This is a high-priority issue that requires immediate attention to resolve the account lock and prevent further access issues."
+classification_v2.txt,14,I want to change my account email address.,Account,Account,Medium,Medium,True,True,True,"{
+  ""category"": ""Account"",
+  ""priority"": ""Medium""
+}"
+classification_v2.txt,15,Please tell me how to update my profile picture.,Account,Account,Low,Low,True,True,True,"{
+  ""category"": ""Account"",
+  ""priority"": ""Low""
+}"
+classification_v3.txt,1,I was charged twice for my monthly subscription.,Billing,Billing,High,High,True,True,True,"{""category"": ""Billing"", ""priority"": ""High""}"
+classification_v3.txt,2,Please explain the additional tax amount in my invoice.,Billing,Billing,Medium,Low,True,False,False,"{""category"": ""Billing"", ""priority"": ""Low""}"
+classification_v3.txt,3,I want a refund for the payment made yesterday.,Billing,Billing,Medium,High,True,False,False,"{""category"": ""Billing"", ""priority"": ""High""}"
+classification_v3.txt,4,My credit card was charged but the order was cancelled.,Billing,Billing,High,High,True,True,True,"{""category"": ""Billing"", ""priority"": ""High""}"
+classification_v3.txt,5,Can you send me a copy of last month's invoice?,Billing,Billing,Low,Low,True,True,True,"{""category"": ""Billing"", ""priority"": ""Low""}"
+classification_v3.txt,6,The application crashes every time I click the login button.,Technical,Technical,High,High,True,True,True,"{""category"": ""Technical"", ""priority"": ""High""}"
+classification_v3.txt,7,The dashboard takes a long time to load.,Technical,Technical,Medium,Medium,True,True,True,"{""category"": ""Technical"", ""priority"": ""Medium""}"
+classification_v3.txt,8,I am getting a 500 server error when uploading a file.,Technical,Technical,High,Medium,True,False,False,"{""category"": ""Technical"", ""priority"": ""Medium""}"
+classification_v3.txt,9,How can I change the display language in the application?,Technical,Technical,Low,Low,True,True,True,"{""category"": ""Technical"", ""priority"": ""Low""}"
+classification_v3.txt,10,The download button is not responding.,Technical,Technical,Medium,Medium,True,True,True,"{""category"": ""Technical"", ""priority"": ""Medium""}"
+classification_v3.txt,11,I forgot my password and cannot access my account.,Account,Account,High,Low,True,False,False,"{""category"": ""Account"", ""priority"": ""Low""}"
+classification_v3.txt,12,Please update the phone number linked to my profile.,Account,Account,Low,Low,True,True,True,"{""category"": ""Account"", ""priority"": ""Low""}"
+classification_v3.txt,13,My account has been locked after several login attempts.,Account,Account,High,High,True,True,True,"{""category"": ""Account"", ""priority"": ""High""}"
+classification_v3.txt,14,I want to change my account email address.,Account,Account,Medium,Low,True,False,False,"{""category"": ""Account"", ""priority"": ""Low""}"
+classification_v3.txt,15,Please tell me how to update my profile picture.,Account,Account,Low,Low,True,True,True,"{""category"": ""Account"", ""priority"": ""Low""}"

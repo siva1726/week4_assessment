@@ -1,0 +1,151 @@
+
+PROMPT ENGINEERING - BAD PROMPTS AND IMPROVED PROMPTS
+
+========================================
+EXAMPLE 1 - CUSTOMER TICKET CLASSIFICATION
+========================================
+
+BAD PROMPT:
+Look at this customer complaint and tell me what it is.
+
+PROBLEMS:
+- No category options are provided.
+- No priority level is specified.
+- No output format is defined.
+- The model may return inconsistent answers.
+
+IMPROVED PROMPT:
+ROLE:
+You are a customer support ticket classifier.
+
+TASK:
+Classify the given ticket.
+
+CATEGORY OPTIONS:
+- Billing
+- Technical
+- Account
+
+PRIORITY OPTIONS:
+- Low
+- Medium
+- High
+
+RULES:
+- Select exactly one category.
+- Select exactly one priority.
+- Do not invent information.
+- Return only valid JSON.
+
+OUTPUT:
+{
+  "category": "Billing",
+  "priority": "High"
+}
+
+TICKET:
+I was charged twice for my subscription.
+
+IMPROVEMENT:
+The improved prompt defines the classification labels,
+priority options, constraints and structured output.
+
+
+========================================
+EXAMPLE 2 - RESUME INFORMATION EXTRACTION
+========================================
+
+BAD PROMPT:
+Read this resume and give me the candidate details.
+
+PROBLEMS:
+- Required fields are not specified.
+- Skills format is unclear.
+- Experience format is not defined.
+- Missing information may be guessed.
+
+IMPROVED PROMPT:
+ROLE:
+You are a resume information extraction assistant.
+
+TASK:
+Extract information from the resume.
+
+REQUIRED FIELDS:
+- name: candidate's full name
+- skills: list of skills
+- years_experience: integer
+
+CONSTRAINTS:
+- Use only information present in the resume.
+- Do not invent missing details.
+- Use 0 for a fresher.
+- Return only valid JSON.
+- Skills must be an array of strings.
+
+OUTPUT:
+{
+  "name": "Arun Kumar",
+  "skills": ["Python", "SQL", "Django"],
+  "years_experience": 2
+}
+
+RESUME:
+My name is Arun Kumar. I have 2 years of experience
+as a Python Developer. My skills include Python,
+SQL and Django.
+
+IMPROVEMENT:
+The improved prompt specifies the required fields,
+data types, missing-value rules and JSON structure.
+
+
+========================================
+EXAMPLE 3 - CREATIVE STORY GENERATION
+========================================
+
+BAD PROMPT:
+Write something about a robot.
+
+PROBLEMS:
+- Topic is too broad.
+- No length is specified.
+- No audience or style is mentioned.
+- Expected output is unclear.
+
+IMPROVED PROMPT:
+ROLE:
+You are a creative short-story writer.
+
+TASK:
+Write a short imaginative story about a robot
+visiting a village for the first time.
+
+CONSTRAINTS:
+- Write 4 to 5 sentences.
+- Use simple English.
+- Include the robot's interaction with villagers.
+- Make the story interesting and original.
+- Do not include explanations outside the story.
+
+OUTPUT:
+Return only the completed story.
+
+IMPROVEMENT:
+The improved prompt provides a specific topic,
+length, writing style and clear output instructions.
+
+
+========================================
+OVERALL CONCLUSION
+========================================
+
+Good prompts should contain:
+1. Clear role and task.
+2. Specific instructions.
+3. Required input and output format.
+4. Constraints and validation rules.
+5. Examples when necessary.
+
+Clear prompts reduce ambiguity and make model
+outputs more consistent and useful.

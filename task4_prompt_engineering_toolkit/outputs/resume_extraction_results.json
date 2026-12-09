@@ -1,0 +1,169 @@
+[
+    {
+        "mode": "without_json_mode",
+        "resume_id": 1,
+        "valid": true,
+        "extracted_data": {
+            "name": "Arun Kumar",
+            "skills": [
+                "Python",
+                "SQL",
+                "Django",
+                "REST API development"
+            ],
+            "years_experience": 2
+        },
+        "raw_output": "{\n    \"name\": \"Arun Kumar\",\n    \"skills\": [\"Python\", \"SQL\", \"Django\", \"REST API development\"],\n    \"years_experience\": 2\n}",
+        "error": null
+    },
+    {
+        "mode": "without_json_mode",
+        "resume_id": 2,
+        "valid": false,
+        "extracted_data": null,
+        "raw_output": "{\n    \"name\": \"Priya Sharma\",\n    \"skills\": [\"Java\", \"HTML\", \"CSS\", \"JavaScript\"],\n    \"years_experience\": 0",
+        "error": "No valid JSON object found"
+    },
+    {
+        "mode": "without_json_mode",
+        "resume_id": 3,
+        "valid": true,
+        "extracted_data": {
+            "name": "Karthik Raj",
+            "skills": [
+                "Excel",
+                "Python",
+                "SQL",
+                "Power BI",
+                "data visualization"
+            ],
+            "years_experience": 5
+        },
+        "raw_output": "{\n    \"name\": \"Karthik Raj\",\n    \"skills\": [\"Excel\", \"Python\", \"SQL\", \"Power BI\", \"data visualization\"],\n    \"years_experience\": 5\n}",
+        "error": null
+    },
+    {
+        "mode": "without_json_mode",
+        "resume_id": 4,
+        "valid": true,
+        "extracted_data": {
+            "name": "Meena Joseph",
+            "skills": [
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Node.js"
+            ],
+            "years_experience": 3
+        },
+        "raw_output": "{\n    \"name\": \"Meena Joseph\",\n    \"skills\": [\"React\", \"JavaScript\", \"HTML\", \"CSS\", \"Node.js\"],\n    \"years_experience\": 3\n}",
+        "error": null
+    },
+    {
+        "mode": "without_json_mode",
+        "resume_id": 5,
+        "valid": true,
+        "extracted_data": {
+            "name": "Vijay Anand",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "TensorFlow",
+                "NumPy",
+                "Pandas"
+            ],
+            "years_experience": 4
+        },
+        "raw_output": "{\n    \"name\": \"Vijay Anand\",\n    \"skills\": [\"Python\", \"Machine Learning\", \"TensorFlow\", \"NumPy\", \"Pandas\"],\n    \"years_experience\": 4\n}",
+        "error": null
+    },
+    {
+        "mode": "with_json_mode",
+        "resume_id": 1,
+        "valid": true,
+        "extracted_data": {
+            "name": "Arun Kumar",
+            "skills": [
+                "Python",
+                "SQL",
+                "Django",
+                "REST API development"
+            ],
+            "years_experience": 2
+        },
+        "raw_output": "{\n    \"name\": \"Arun Kumar\",\n    \"skills\": [\"Python\", \"SQL\", \"Django\", \"REST API development\"],\n    \"years_experience\": 2\n}",
+        "error": null
+    },
+    {
+        "mode": "with_json_mode",
+        "resume_id": 2,
+        "valid": true,
+        "extracted_data": {
+            "name": "Priya Sharma",
+            "skills": [
+                "Java",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "years_experience": 0
+        },
+        "raw_output": "{\n    \"name\": \"Priya Sharma\",\n    \"skills\": [\"Java\", \"HTML\", \"CSS\", \"JavaScript\"],\n    \"years_experience\": 0\n}",
+        "error": null
+    },
+    {
+        "mode": "with_json_mode",
+        "resume_id": 3,
+        "valid": true,
+        "extracted_data": {
+            "name": "Karthik Raj",
+            "skills": [
+                "Excel",
+                "Python",
+                "SQL",
+                "Power BI",
+                "data visualization"
+            ],
+            "years_experience": 5
+        },
+        "raw_output": "{\n    \"name\": \"Karthik Raj\",\n    \"skills\": [\"Excel\", \"Python\", \"SQL\", \"Power BI\", \"data visualization\"],\n    \"years_experience\": 5\n}",
+        "error": null
+    },
+    {
+        "mode": "with_json_mode",
+        "resume_id": 4,
+        "valid": true,
+        "extracted_data": {
+            "name": "Meena Joseph",
+            "skills": [
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Node.js"
+            ],
+            "years_experience": 3
+        },
+        "raw_output": "{\n    \"name\": \"Meena Joseph\",\n    \"skills\": [\"React\", \"JavaScript\", \"HTML\", \"CSS\", \"Node.js\"],\n    \"years_experience\": 3\n}",
+        "error": null
+    },
+    {
+        "mode": "with_json_mode",
+        "resume_id": 5,
+        "valid": true,
+        "extracted_data": {
+            "name": "Vijay Anand",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "TensorFlow",
+                "NumPy",
+                "Pandas"
+            ],
+            "years_experience": 4
+        },
+        "raw_output": "{\n    \"name\": \"Vijay Anand\",\n    \"skills\": [\"Python\", \"Machine Learning\", \"TensorFlow\", \"NumPy\", \"Pandas\"],\n    \"years_experience\": 4\n}",
+        "error": null
+    }
+]

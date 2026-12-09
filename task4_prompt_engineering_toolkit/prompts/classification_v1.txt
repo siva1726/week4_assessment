@@ -1,0 +1,11 @@
+
+Classify the following customer support ticket.
+
+Choose one category: Billing, Technical, Account.
+Choose one priority: Low, Medium, High.
+
+Return only:
+Category: <category>
+Priority: <priority>
+
+Ticket: {ticket}

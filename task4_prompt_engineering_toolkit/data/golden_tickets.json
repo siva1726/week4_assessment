@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "ticket": "I was charged twice for my monthly subscription.",
+    "expected_category": "Billing",
+    "expected_priority": "High"
+  },
+  {
+    "id": 2,
+    "ticket": "Please explain the additional tax amount in my invoice.",
+    "expected_category": "Billing",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 3,
+    "ticket": "I want a refund for the payment made yesterday.",
+    "expected_category": "Billing",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 4,
+    "ticket": "My credit card was charged but the order was cancelled.",
+    "expected_category": "Billing",
+    "expected_priority": "High"
+  },
+  {
+    "id": 5,
+    "ticket": "Can you send me a copy of last month's invoice?",
+    "expected_category": "Billing",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 6,
+    "ticket": "The application crashes every time I click the login button.",
+    "expected_category": "Technical",
+    "expected_priority": "High"
+  },
+  {
+    "id": 7,
+    "ticket": "The dashboard takes a long time to load.",
+    "expected_category": "Technical",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 8,
+    "ticket": "I am getting a 500 server error when uploading a file.",
+    "expected_category": "Technical",
+    "expected_priority": "High"
+  },
+  {
+    "id": 9,
+    "ticket": "How can I change the display language in the application?",
+    "expected_category": "Technical",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 10,
+    "ticket": "The download button is not responding.",
+    "expected_category": "Technical",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 11,
+    "ticket": "I forgot my password and cannot access my account.",
+    "expected_category": "Account",
+    "expected_priority": "High"
+  },
+  {
+    "id": 12,
+    "ticket": "Please update the phone number linked to my profile.",
+    "expected_category": "Account",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 13,
+    "ticket": "My account has been locked after several login attempts.",
+    "expected_category": "Account",
+    "expected_priority": "High"
+  },
+  {
+    "id": 14,
+    "ticket": "I want to change my account email address.",
+    "expected_category": "Account",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 15,
+    "ticket": "Please tell me how to update my profile picture.",
+    "expected_category": "Account",
+    "expected_priority": "Low"
+  }
+]
